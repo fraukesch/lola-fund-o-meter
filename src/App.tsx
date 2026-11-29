@@ -235,7 +235,10 @@ const donations = {
             235.4,
             51,
             295.5,
-        ]
+        ],
+        Dec: [
+            
+        ],
     }
 }
 
@@ -312,6 +315,10 @@ function App() {
                 <Month name='November' sum={accumulateMonth(donations['2026'].Nov)} sessionsWithHoursAndPrice={[
                     {numberOfSessions: 5, hours: 2, pricePerHour: 63}, // Sundays
                     {numberOfSessions: 4, hours: 1.5, pricePerHour: 63}, // Wednesdays
+                ]}/>
+                <Month name='December' sum={accumulateMonth(donations['2026'].Dec)} sessionsWithHoursAndPrice={[
+                    {numberOfSessions: 3, hours: 2, pricePerHour: 63}, // Sundays
+                    {numberOfSessions: 3, hours: 1.5, pricePerHour: 63}, // Wednesdays
                 ]}/>
             </Year>
 
