@@ -238,7 +238,7 @@ const donations = {
             12,
         ],
         Dec: [
-            
+           417, 
         ],
     }
 }
